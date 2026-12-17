@@ -1,0 +1,20 @@
+# Keep secrets out of git. Files listed here are never added by `git add`.
+
+# Environment and key files
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+# Cloudflare Wrangler local state
+.wrangler/
+
+# Dependencies
+node_modules/
+
+# System clutter
+.DS_Store
+Thumbs.db
